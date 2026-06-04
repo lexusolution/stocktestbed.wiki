@@ -5,10 +5,10 @@ A production‑style, CKA‑ready Kubernetes cluster using **kubeadm**, **contai
 ## Cluster Topology
 - **1 Control Plane Node**
 - **2 Worker Nodes**
-- **OS:** Rocky Linux 9 (Minimal)
-- **Container Runtime:** containerd
-- **CNI:** Calico
-- **Networking CIDR:** 192.168.0.0/16
+- **3 OS:** Rocky Linux 9 (Minimal)
+- **4 Container Runtime:** containerd
+- **5 CNI:** Calico
+- **6 Networking CIDR:** 192.168.0.0/16
 
 ---
 
@@ -103,7 +103,7 @@ A production‑style, CKA‑ready Kubernetes cluster using **kubeadm**, **contai
 ### Restart and enable the service:
 **Bash**
 
-'sudo systemctl restart containerd`
+`sudo systemctl restart containerd`
  
 `sudo systemctl enable containerd`
 
